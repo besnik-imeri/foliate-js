@@ -2,7 +2,7 @@
   "name": "foliate-js",
   "version": "0.0.0",
   "description": "Render e-books in the browser",
-  "packageManager": "npm@11.19.1",
+  "packageManager": "npm@11.21.3",
   "engines": {
     "node": ">=24.0.0 <25",
     "npm": ">=11.19.1 <12"
@@ -10,7 +10,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "24.22.3",
+      "version": "24.24.0",
       "onFail": "error"
     }
   },
