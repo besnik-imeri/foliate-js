@@ -962,6 +962,10 @@ export class Paginator extends HTMLElement {
                     }
                 }
             } else if (!this.scrolled) {
+                // A partially loaded spread can clamp the scroll position
+                // to half a page. Keep the requested anchor until fill ends.
+                if (this.#filling && Math.abs(this.#renderedStart
+                    - this.#renderedPage * this.size) > 1) return
                 this.#afterScroll('container-scroll')
             }
         }, 250)
